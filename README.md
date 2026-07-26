@@ -23,6 +23,7 @@ Engineered a C++ compiler for the WLP4 language (Waterloo Language Plus Pointers
 * Relevant Coursework: CS 241 Compiler Development, CS 246 Object-Oriented Software Engineering, CS 240 Data Structures, CS 245 Logic and Computation.
 
 ## 🏆 Hackathon Highlights
-* **CxC (Feb 2026):** Winner — Most Creative Data Visualization
-* **DeltaHacks (Jan 2026)**
-* **ChessHacks (Nov 2025)**
+* **CxC 2026:** Winner — Most Creative Data Visualization
+* **Hack The 6ix 2026**
+* **DeltaHacks 2026**
+* **ChessHacks 2025**
