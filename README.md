@@ -1,5 +1,7 @@
-# Bosco Zhang
+# Hey! I'm Bosco 👋
 **Incoming @ Shopify | AI Software Developer @ Pitstop (Fullbay) | 3A CS @ University of Waterloo**
+
+![Profile Views](https://komarev.com/ghpvc/?username=BoscoZhangers&color=blue)
 
 I build highly optimized backend systems and AI-driven products, taking them from design to production. My core focus is on predictive analytics, document understanding, and building robust APIs that scale. I am currently interning as an AI Software Developer at Fullbay for my Spring 2026 co-op (May 2026 - August 2026).
 
