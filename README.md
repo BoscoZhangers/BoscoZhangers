@@ -1,5 +1,5 @@
 # Hey! I'm Bosco 👋
-**Incoming @ Shopify | AI Software Developer @ Pitstop (Fullbay) | 3A CS @ University of Waterloo**
+**SWE @ Shopify | CS @ University of Waterloo**
 
 ![Profile Views](https://komarev.com/ghpvc/?username=BoscoZhangers&color=blue)
 
